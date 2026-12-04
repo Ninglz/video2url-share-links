@@ -1,11 +1,17 @@
 # video2url
 
-Video2URL 官方 Node.js 服务端 SDK（`video2url@0.1.0`），提供媒体直传、分片断点续传、远程 URL 导入、分享链接与字幕管理、自定义域名绑定及 Webhook 签名校验等能力。
+Official Node.js SDK (`video2url@0.1.0`) for **Video2URL** — convert MP4, MOV, WebM, MKV, screen recordings, images, and PDFs into fast, shareable URLs via direct upload, R2 multipart resumable transfer (up to **5 GB**), remote URL import, password-protected links, custom CNAME domains, and webhooks.
 
-- **官方网站**：https://video2url.com
-- **API 文档**：https://video2url.com/docs/api
-- **GitHub 仓库**：https://github.com/Ninglz/video2url-share-links
-- **运行环境**：Node.js >= 20（支持 ESM 与 CommonJS，完整 TypeScript 类型定义，零第三方依赖）
+Video2URL 官方 Node.js 服务端 SDK（`video2url@0.1.0`），提供媒体直传、R2 分片断点续传（单文件最高支持 **5 GB**）、远程 URL 导入、密码分享链接与字幕管理、自定义域名绑定及 Webhook 签名校验等能力。
+
+- **Website / 官方网站**：https://video2url.com
+- **Pricing & Limits / 套餐额度**：Free `100 MB` · Pro `1 GB` · Business `5 GB`（https://video2url.com/pricing）
+- **Auth Methods / 登录方式**：Google OAuth · GitHub OAuth · 6-digit Email OTP
+- **Remote MCP Server / 远程 MCP 端点**：`https://video2url.com/api/mcp`（Docs: https://video2url.com/docs/mcp）
+- **API Reference / API 文档**：https://video2url.com/docs/api
+- **Use Cases / 常用场景**：[Screen Recording to URL](https://video2url.com/screen-recording-to-url) · [MOV to URL](https://video2url.com/mov-to-url) · [Cloudflare Workers & R2 Architecture](https://video2url.com/guides/cloudflare-workers-r2-video-hosting)
+- **GitHub Repository / GitHub 仓库**：https://github.com/Ninglz/video2url-share-links
+- **Runtime / 运行环境**：Node.js >= 20（ESM & CommonJS, full TypeScript types, zero third-party dependencies）
 
 > ⚠️ **占位符域名提示**：本文档示例中的 `example.com` 仅为语法占位符，不承诺存在或可访问。实际接入时请替换为您业务中真实公开可访问的媒体 URL 或服务端回调地址。
 
